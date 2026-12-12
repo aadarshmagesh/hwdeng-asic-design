@@ -1,1 +1,25 @@
+# Blue print for how to break into big tech for hardare engineer
+Stage 1: 
+Learn core concepts - 3.5 GPA Ideal 
+1. Need curricular or extracurricular experiences (Projects, Hackathons, Robotics)
+- He built a audio visualizer (Digital Signla processing, Coding, Prototyping)
+2. Get work experience and prioritize learning. (Cold email, likedin message, Personal connections etc.)
+- He emailed a bunch of different investigators and somehow got an internship that he was heavily underqualified for
+3. Build yourself with your experiences and build a profile that can be built into your engineering story.
+4. Resume:
+- Focus on Technical and remove the fluff on resume
+- Use Keywords and Technical Concepts
+- Flex (Within Reason) Class Projects & Key Performance Metrics
+5. Make a seperate Resume for each role
+
+#Stage 2:
+Apply everywhere and anywhere
+1. Reach out in linkedin, Uses college recources, Apply to mulitple roles at the same company
+
+# Stage 3 Interview :
+1. For hardware and software, leetcode is a must apparently.
+2. Specialize in C/C++ for hardware since it is more efficient and versatile
+3. Stick with mostly Leetcode easy & medium and maybe a few hard (Don't Go Crazy with Leetcode)
+4. Brush up on role specific specifications & Topics (HDL Bits is good for system verilog)
+
 
