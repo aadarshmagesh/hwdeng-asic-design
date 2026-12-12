@@ -23,5 +23,19 @@ Apply everywhere and anywhere
 4. Brush up on role specific specifications & Topics (HDL Bits is good for system verilog)
 
 
+Verilog % VHDL Explanation:
+HDL: A language used to describe digital logic circuits, writing code that becomes the machine. Can be made into a ASIC or a FGPA.
+- Hardware isnt seuquential set of instruction like how software works, things happen simultaneously and this is very important to udnderstand to master hardware.
+Verilog : similar to C, easier to pickup, heavily favoured in the department. (memorizing syntax is easy but mastering the underlying the digital logic concepts is hard)
+VHDL: Very strict, strong typing, and rigourous structures
+1. Simulation is after writing the code. Test the design vitrually. Test your logic, catch the bugs, and tests the perfect timing.
+2. Synthsis: Converting abstract HDL code into physical hardware structures, decides how to wire up the circuit to match your HDL
+3. Write HDL --> Simulate --> Synthesize (figure out theHDL in terms of logic gates) --> Implement (decides where to place the logic gates physicaly) --> Generate (generate file containing the final configuration) --> Program the FPGA (to do tha task you want it to)
+4.  a) Structural design (very manual and describethe logic in text and manually wire them together)  b) Behaviorial Design (Very abstract, describe what the hardware should do and trust the tool to make the best configuration)
+5. Logic Types - a) Combinational Logic (Output depends entirely on current inputs)    b) Sequential Logic (Powerful, Output depends on curent inputs and current states) 
+6. People create Test benches to test the main design autonomously
+7. Do not treat HDL code as software code. Dont forget Simulation.
+("Verilog and VHDL are not used to program hardware - They are used to create Hardware")
+
 
 
