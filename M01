@@ -1,41 +1,39 @@
-# Blue print for how to break into big tech for hardare engineer
-Stage 1: 
-Learn core concepts - 3.5 GPA Ideal 
-1. Need curricular or extracurricular experiences (Projects, Hackathons, Robotics)
-- He built a audio visualizer (Digital Signla processing, Coding, Prototyping)
-2. Get work experience and prioritize learning. (Cold email, likedin message, Personal connections etc.)
-- He emailed a bunch of different investigators and somehow got an internship that he was heavily underqualified for
-3. Build yourself with your experiences and build a profile that can be built into your engineering story.
-4. Resume:
-- Focus on Technical and remove the fluff on resume
-- Use Keywords and Technical Concepts
-- Flex (Within Reason) Class Projects & Key Performance Metrics
-5. Make a seperate Resume for each role
+https://docs.google.com/document/d/1vH2ncZgrn7SZPw8ajyDMEgqyBd661alPg5dPxXsOboA/edit?usp=sharing
+-----------------------
+AND GATE:
 
-#Stage 2:
-Apply everywhere and anywhere
-1. Reach out in linkedin, Uses college recources, Apply to mulitple roles at the same company
+module top_module( 
+    input a, 
+    input b, 
+    output out );
+    assign out = a && b 
+endmodule;
+-----------------------
+2TO1 MUX:
 
-# Stage 3 Interview :
-1. For hardware and software, leetcode is a must apparently.
-2. Specialize in C/C++ for hardware since it is more efficient and versatile
-3. Stick with mostly Leetcode easy & medium and maybe a few hard (Don't Go Crazy with Leetcode)
-4. Brush up on role specific specifications & Topics (HDL Bits is good for system verilog)
+module top_module( 
+    input a, b, sel,
+    output out );
+    assign out = (sel == 0) ? a:b;
 
+endmodule
+-----------------------
+4 BIT-CONTER:
 
-Verilog % VHDL Explanation:
-HDL: A language used to describe digital logic circuits, writing code that becomes the machine. Can be made into a ASIC or a FGPA.
-- Hardware isnt seuquential set of instruction like how software works, things happen simultaneously and this is very important to udnderstand to master hardware.
-Verilog : similar to C, easier to pickup, heavily favoured in the department. (memorizing syntax is easy but mastering the underlying the digital logic concepts is hard)
-VHDL: Very strict, strong typing, and rigourous structures
-1. Simulation is after writing the code. Test the design vitrually. Test your logic, catch the bugs, and tests the perfect timing.
-2. Synthsis: Converting abstract HDL code into physical hardware structures, decides how to wire up the circuit to match your HDL
-3. Write HDL --> Simulate --> Synthesize (figure out theHDL in terms of logic gates) --> Implement (decides where to place the logic gates physicaly) --> Generate (generate file containing the final configuration) --> Program the FPGA (to do tha task you want it to)
-4.  a) Structural design (very manual and describethe logic in text and manually wire them together)  b) Behaviorial Design (Very abstract, describe what the hardware should do and trust the tool to make the best configuration)
-5. Logic Types - a) Combinational Logic (Output depends entirely on current inputs)    b) Sequential Logic (Powerful, Output depends on curent inputs and current states) 
-6. People create Test benches to test the main design autonomously
-7. Do not treat HDL code as software code. Dont forget Simulation.
-("Verilog and VHDL are not used to program hardware - They are used to create Hardware")
+module top_module (
+    input clk,
+    input reset,      // Synchronous active-high reset
+    output reg [3:0] q);
+    always @ (posedge clk) 
+        begin
+            if (reset)
+                q <= 4'd0;
+            else
+            	q <= q + 4'd1;
+        end
+
+endmodule
+-----------------------
 
 
 
